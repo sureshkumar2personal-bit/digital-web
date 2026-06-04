@@ -1,0 +1,92 @@
+.mini-game {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.game-content {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.game-info {
+  flex: 1;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1F2937;
+  margin: 0 0 4px;
+}
+
+.description {
+  font-size: 14px;
+  color: #6B7280;
+  margin: 0;
+}
+
+.play-button {
+  background-color: #FF6B35;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%;
+}
+
+.play-button:hover {
+  background-color: #E55A2B;
+}
+
+.play-button:focus {
+  outline: 2px solid #FFC107;
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .game-content {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .game-info {
+    margin-bottom: 0;
+    margin-right: 16px;
+  }
+
+  .play-button {
+    width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .mini-game {
+    margin-bottom: 12px;
+  }
+
+  .game-content {
+    padding: 12px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  .description {
+    font-size: 13px;
+  }
+
+  .play-button {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+}

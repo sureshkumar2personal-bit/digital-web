@@ -1,0 +1,90 @@
+.karma-bar {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.karma-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.karma-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1F2937;
+}
+
+.karma-level {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.karma-progress-container {
+  height: 8px;
+  background-color: #E5E7EB;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.karma-progress-bar {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.karma-text {
+  font-size: 12px;
+  color: #6B7280;
+  font-weight: 500;
+  text-align: right;
+  margin-top: 4px;
+}
+
+/* Tablet and up */
+@media (min-width: 768px) {
+  .karma-bar {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  .karma-title {
+    font-size: 18px;
+  }
+
+  .karma-level {
+    font-size: 16px;
+  }
+
+  .karma-progress-container {
+    height: 10px;
+  }
+
+  .karma-text {
+    font-size: 13px;
+  }
+}
+
+/* Mobile small */
+@media (max-width: 480px) {
+  .karma-bar {
+    padding: 12px;
+    margin-bottom: 12px;
+  }
+
+  .karma-title {
+    font-size: 14px;
+  }
+
+  .karma-level {
+    font-size: 12px;
+  }
+
+  .karma-text {
+    font-size: 11px;
+  }
+}

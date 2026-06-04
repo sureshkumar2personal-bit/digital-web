@@ -1,0 +1,269 @@
+.pooja-room-container {
+  min-height: 100vh;
+  background-color: #F8F9FA;
+  position: relative;
+}
+
+.pooja-content {
+  padding: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.diya-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.06;
+}
+
+.diya-background.flicker {
+  opacity: 0.08;
+  transition: opacity 0.3s;
+}
+
+.diya-icon {
+  font-size: 120px;
+  filter: drop-shadow(0 0 40px rgba(255, 193, 7, 0.5));
+}
+
+.altar-card {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+}
+
+.altar-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.altar-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.deity-card {
+  width: calc(50% - 6px);
+  background-color: #F8F9FA;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  border: 2px solid #E5E7EB;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.deity-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.deity-card:focus {
+  outline: 2px solid #FF6B35;
+  outline-offset: 2px;
+}
+
+.deity-icon {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.deity-name {
+  font-size: 14px;
+  color: #2D3748;
+  font-weight: 600;
+}
+
+.items-card {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+}
+
+.items-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.items-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.item-card {
+  width: calc(33.333% - 8px);
+  background-color: #F8F9FA;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.item-icon {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.item-name {
+  font-size: 12px;
+  color: #6B7280;
+  margin-top: 8px;
+}
+
+.item-count {
+  font-size: 18px;
+  font-weight: 700;
+  color: #10B981;
+  margin-top: 4px;
+}
+
+.start-card {
+  background-color: #FFFAE6;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  border: 2px solid #FFC107;
+}
+
+.start-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+}
+
+.start-icon {
+  margin-bottom: 12px;
+}
+
+.start-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #B8860B;
+  margin: 12px 0;
+}
+
+.start-button {
+  background-color: #FF6B35;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.start-button:hover {
+  background-color: #E55A2B;
+  transform: translateY(-1px);
+}
+
+.start-button:focus {
+  outline: 2px solid #FFC107;
+  outline-offset: 2px;
+}
+
+.start-button.active {
+  background-color: #10B981;
+}
+
+@media (min-width: 768px) {
+  .pooja-content {
+    padding: 24px;
+  }
+
+  .altar-grid {
+    gap: 16px;
+  }
+
+  .deity-card {
+    width: calc(50% - 8px);
+  }
+
+  .items-grid {
+    gap: 16px;
+  }
+
+  .item-card {
+    width: calc(33.333% - 11px);
+  }
+}
+
+@media (max-width: 480px) {
+  .pooja-content {
+    padding: 12px;
+  }
+
+  .altar-card,
+  .items-card,
+  .start-card {
+    margin-bottom: 12px;
+    padding: 16px;
+  }
+
+  .altar-title,
+  .items-title {
+    font-size: 18px;
+  }
+
+  .deity-card {
+    width: calc(50% - 4px);
+    padding: 16px;
+  }
+
+  .deity-icon {
+    font-size: 32px;
+  }
+
+  .item-card {
+    width: calc(50% - 6px);
+  }
+
+  .item-icon {
+    font-size: 26px;
+  }
+
+  .start-title {
+    font-size: 20px;
+  }
+
+  .start-button {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 767px) {
+  .item-card {
+    width: calc(50% - 6px);
+  }
+}

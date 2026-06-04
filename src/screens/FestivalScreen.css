@@ -1,0 +1,165 @@
+.festival-container {
+  min-height: 100vh;
+  background-color: #F8F9FA;
+}
+
+.festival-content {
+  padding: 16px;
+}
+
+.festival-card {
+  margin-bottom: 16px;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.festival-card:hover {
+  transform: translateY(-2px);
+}
+
+.festival-inner {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+}
+
+.festival-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.deity-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+  font-size: 24px;
+}
+
+.info {
+  flex: 1;
+}
+
+.festival-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1F2937;
+  margin: 0 0 4px;
+}
+
+.festival-date {
+  font-size: 14px;
+  color: #6B7280;
+  margin: 0;
+}
+
+.festival-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.deity-tag {
+  align-self: flex-start;
+  background-color: #FEF3C7;
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-size: 12px;
+  color: #D97706;
+  font-weight: 600;
+}
+
+.do-button {
+  background-color: #FF6B35;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.do-button:hover {
+  background-color: #E55A2B;
+}
+
+.do-button:focus {
+  outline: 2px solid #FFC107;
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .festival-content {
+    padding: 24px;
+  }
+
+  .festival-card {
+    margin-bottom: 20px;
+  }
+
+  .festival-inner {
+    padding: 20px;
+  }
+
+  .festival-name {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .festival-content {
+    padding: 12px;
+  }
+
+  .festival-card {
+    margin-bottom: 12px;
+  }
+
+  .festival-inner {
+    padding: 12px;
+  }
+
+  .deity-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    margin-right: 10px;
+  }
+
+  .festival-name {
+    font-size: 16px;
+  }
+
+  .festival-date {
+    font-size: 13px;
+  }
+
+  .deity-tag {
+    font-size: 11px;
+    padding: 3px 10px;
+  }
+
+  .do-button {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  .festival-footer {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .do-button {
+    width: 100%;
+    text-align: center;
+  }
+}

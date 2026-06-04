@@ -1,0 +1,195 @@
+.pilgrimage-container {
+  min-height: 100vh;
+  background-color: #F8F9FA;
+}
+
+.pilgrimage-content {
+  padding: 16px;
+}
+
+.pilgrimage-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1F2937;
+  margin: 0 0 4px;
+}
+
+.pilgrimage-subtitle {
+  font-size: 14px;
+  color: #6B7280;
+  margin: 0 0 20px;
+}
+
+.destinations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.destination-card {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.destination-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.destination-inner {
+  padding: 16px;
+}
+
+.destination-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.temple-icon {
+  font-size: 28px;
+  margin-right: 12px;
+}
+
+.destination-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1F2937;
+  margin: 0;
+}
+
+.distance {
+  font-size: 14px;
+  color: #10B981;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.progress-bar-container {
+  height: 8px;
+  background-color: #E5E7EB;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #10B981;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.milestones {
+  display: flex;
+  justify-content: flex-start;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.milestone {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #E5E7EB;
+  transition: background-color 0.2s;
+}
+
+.milestone.complete {
+  background-color: #10B981;
+}
+
+.start-button {
+  background-color: #FF6B35;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s;
+}
+
+.start-button:hover {
+  background-color: #E55A2B;
+}
+
+.start-button:focus {
+  outline: 2px solid #FFC107;
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .pilgrimage-content {
+    padding: 24px;
+  }
+
+  .destinations-list {
+    gap: 20px;
+  }
+
+  .pilgrimage-title {
+    font-size: 28px;
+  }
+
+  .pilgrimage-subtitle {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pilgrimage-content {
+    padding: 12px;
+  }
+
+  .pilgrimage-title {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .pilgrimage-subtitle {
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+
+  .destinations-list {
+    gap: 12px;
+  }
+
+  .destination-inner {
+    padding: 12px;
+  }
+
+  .temple-icon {
+    font-size: 24px;
+    margin-right: 10px;
+  }
+
+  .destination-name {
+    font-size: 18px;
+  }
+
+  .distance {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+
+  .milestones {
+    margin-bottom: 12px;
+  }
+
+  .milestone {
+    width: 10px;
+    height: 10px;
+  }
+
+  .start-button {
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+}

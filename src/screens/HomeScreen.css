@@ -1,0 +1,282 @@
+.home-container {
+  min-height: 100vh;
+  background-color: #F8F9FA;
+}
+
+.home-content {
+  padding: 16px;
+}
+
+.welcome-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.avatar-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.avatar {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.avatar-3d-container,
+.avatar-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #FFE0B2;
+  background-color: #F8F9FA;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.avatar-toggle {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  background-color: #FF6B35;
+  color: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.avatar-toggle:hover {
+  background-color: #E55A2B;
+  transform: scale(1.1);
+}
+
+.avatar-toggle:active {
+  transform: scale(0.95);
+}
+
+.welcome-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2D3748;
+  margin: 8px 0 4px;
+  text-align: center;
+}
+
+.welcome-subtitle {
+  font-size: 14px;
+  color: #718096;
+  text-align: center;
+}
+
+.quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  margin: 20px 0;
+  gap: 12px;
+}
+
+.action-card {
+  width: calc(50% - 6px);
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.action-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.action-card:focus {
+  outline: 2px solid #FF6B35;
+  outline-offset: 2px;
+}
+
+.action-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.action-text {
+  font-size: 16px;
+  font-weight: 500;
+  color: #2D3748;
+  text-align: center;
+}
+
+.quote-card {
+  background-color: #FFF8E1;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 24px;
+  border-left: 4px solid #FFC107;
+}
+
+.quote-text {
+  font-size: 14px;
+  color: #4A5568;
+  font-style: italic;
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+.quote-author {
+  font-size: 12px;
+  color: #718096;
+  font-style: italic;
+  text-align: right;
+}
+
+/* Tablet and up */
+@media (min-width: 768px) {
+  .home-content {
+    padding: 24px;
+  }
+
+  .avatar-3d-container,
+  .avatar-img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .avatar-toggle {
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
+    bottom: -6px;
+    right: -6px;
+  }
+
+  .welcome-title {
+    font-size: 26px;
+  }
+
+  .welcome-subtitle {
+    font-size: 16px;
+  }
+
+  .quick-actions {
+    gap: 16px;
+  }
+
+  .action-card {
+    width: calc(50% - 8px);
+    padding: 20px;
+  }
+
+  .action-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .action-text {
+    font-size: 18px;
+  }
+}
+
+/* Mobile small */
+@media (max-width: 480px) {
+  .home-content {
+    padding: 12px;
+  }
+
+  .avatar-3d-container,
+  .avatar-img {
+    width: 50px;
+    height: 50px;
+    border-width: 2px;
+  }
+
+  .avatar-toggle {
+    width: 20px;
+    height: 20px;
+    font-size: 9px;
+    bottom: -3px;
+    right: -3px;
+  }
+
+  .welcome-title {
+    font-size: 20px;
+    margin: 6px 0 3px;
+  }
+
+  .welcome-subtitle {
+    font-size: 13px;
+  }
+
+  .quick-actions {
+    gap: 10px;
+    margin: 16px 0;
+  }
+
+  .action-card {
+    width: calc(50% - 5px);
+    padding: 12px;
+  }
+
+  .action-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 6px;
+  }
+
+  .action-text {
+    font-size: 14px;
+  }
+
+  .quote-card {
+    padding: 12px;
+    margin-top: 20px;
+  }
+
+  .quote-text {
+    font-size: 13px;
+  }
+
+  .quote-author {
+    font-size: 11px;
+  }
+}
+
+/* Intermediate tablets (481px - 767px) */
+@media (min-width: 481px) and (max-width: 767px) {
+  .quick-actions {
+    gap: 12px;
+  }
+
+  .action-card {
+    width: calc(50% - 6px);
+  }
+
+  .action-text {
+    font-size: 15px;
+  }
+}
